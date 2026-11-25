@@ -48,10 +48,15 @@ def two_sum_brute(nums, target):
 
 def two_sum_fast(nums, target):
     """То же, что two_sum_brute, но за один проход со словарём."""
-    seen = {}  
-    for j in range(len(nums)):
-        need = target - nums[j]
-        if need in seen:
-            return (seen[need], j)
-        seen[nums[j]] = j
+    d = {}
+    for i in range(len(nums)):
+        completment = target  - nums[i]
+        if completment in d:
+            return d[completment], i
+        else:
+            d[nums[i]] = i
+        
     return None
+
+print(two_sum_fast([2,7,15,11], 9))
+print(two_sum_brute([2,7,15,11], 9))
