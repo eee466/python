@@ -1,0 +1,5 @@
+operation,n,list,deque_or_ll,ratio
+queue: pop(0) / popleft,10000,0.085411,0.001033,82.7
+prepend: insert(0) / ll_prepend,10000,0.010108,0.002313,4.4
+queue: pop(0) / popleft,100000,8.611533,0.003445,2500.0
+prepend: insert(0) / ll_prepend,100000,0.913260,0.015526,58.8

@@ -12,7 +12,7 @@ def ensure_storage(path):
             writer = csv.writer(f)
             writer.writerow(STUDENT_FIELDS)
 
-
+ 
 def load_students(path):
     ensure_storage(path)
     with open(path, encoding="utf-8", newline="") as f:
